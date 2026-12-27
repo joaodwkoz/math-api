@@ -1,7 +1,5 @@
-import express from "express";
+import { app } from "./src/app/app.js";
 import { PORT } from "./src/config/config.js";
-
-const app = express();
 
 app.listen(PORT, () => {
   console.log(`Server running at port ${PORT}.`);
